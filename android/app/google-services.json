@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "844249825191",
+    "project_id": "cars-747d7",
+    "storage_bucket": "cars-747d7.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:844249825191:android:6280da52d65d84f01f4082",
+        "android_client_info": {
+          "package_name": "com.example.firrebase_car"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBqW52EQ9eCVjA7iXJG1_nKbLyr1RvmJ7U"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
